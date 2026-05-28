@@ -159,7 +159,151 @@ footer { background: #050505; border-top: 1px solid rgba(255,215,0,0.1); padding
 .footer-logo { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; font-weight: 900; color: var(--amarelo); margin-bottom: 10px; }
 .footer-sub { font-size: 12px; color: rgba(255,255,255,0.3); line-height: 1.7; }
 
-@media (max-width: 768px) {
+/* PROMO RELÂMPAGO */
+.promo-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(90deg, #FF4500, #FF6B00);
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin-bottom: 18px;
+  animation: pulse-badge 1.5s ease-in-out infinite;
+}
+@keyframes pulse-badge {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.88; transform: scale(1.02); }
+}
+.promo-raio { font-size: 16px; }
+.promo-texto {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.promo-timer {
+  background: var(--preto);
+  border: 1px solid rgba(255,69,0,0.4);
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.timer-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 4px;
+}
+.timer-digits {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 42px;
+  font-weight: 900;
+  color: #FF4500;
+  line-height: 1;
+  letter-spacing: 0.05em;
+  animation: timer-pulse 1s ease-in-out infinite;
+}
+@keyframes timer-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.75; }
+}
+
+.promo-preco-wrap { text-align: center; margin-bottom: 22px; }
+.promo-de {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+.promo-de-label { font-size: 12px; color: rgba(255,255,255,0.35); }
+.promo-de-valor {
+  font-size: 18px;
+  color: rgba(255,255,255,0.3);
+  text-decoration: line-through;
+  font-weight: 600;
+}
+.promo-por {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  margin-bottom: 12px;
+}
+.promo-por-label {
+  font-size: 12px;
+  color: rgba(255,255,255,0.45);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.promo-valor {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 76px;
+  font-weight: 900;
+  color: var(--amarelo);
+  line-height: 1;
+}
+.promo-rs {
+  font-size: 32px;
+  vertical-align: super;
+  line-height: 0;
+}
+.promo-economia-pill {
+  display: inline-block;
+  background: rgba(0,217,127,0.15);
+  color: var(--verde);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 20px;
+  letter-spacing: 0.03em;
+}
+
+.btn-combo-promo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  background: linear-gradient(135deg, #FF6B00, #FF4500);
+  color: #fff;
+  padding: 18px 24px;
+  border-radius: 12px;
+  font-weight: 900;
+  text-decoration: none;
+  margin-bottom: 14px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  box-shadow: 0 6px 30px rgba(255,80,0,0.35);
+  animation: cta-glow 2s ease-in-out infinite;
+}
+@keyframes cta-glow {
+  0%, 100% { box-shadow: 0 6px 30px rgba(255,80,0,0.35); }
+  50% { box-shadow: 0 8px 40px rgba(255,80,0,0.6); }
+}
+.btn-combo-promo:hover { transform: translateY(-2px); box-shadow: 0 12px 48px rgba(255,80,0,0.55); }
+.btn-combo-top {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 20px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.btn-combo-sub {
+  font-size: 12px;
+  font-weight: 500;
+  opacity: 0.85;
+  letter-spacing: 0.02em;
+}
+
   .nav-links { display: none; }
   .hero { grid-template-columns: 1fr; gap: 40px; padding-top: 48px; }
   .equipe-grid { grid-template-columns: 1fr; }
@@ -180,11 +324,11 @@ footer { background: #050505; border-top: 1px solid rgba(255,215,0,0.1); padding
     <li><a href="#combo">Combo</a></li>
     <li><a href="#faq">FAQ</a></li>
   </ul>
-  <a href="#combo" class="nav-cta">Combo — R$47</a>
+  <a href="#combo" class="nav-cta">Combo — R$9,90</a>
 </nav>
 
 <div class="urgency-bar" id="urgency-bar">
-  🔥 Oferta especial de lançamento — Combo 3 guias por R$47 <span>· Válido por tempo limitado</span>
+  🔥 Oferta especial de lançamento — Combo 3 guias por R$9,90 <span>· Válido por tempo limitado</span>
 </div>
 
 <section style="background: var(--preto);">
@@ -235,7 +379,7 @@ footer { background: #050505; border-top: 1px solid rgba(255,215,0,0.1); padding
             <div class="hc-title" style="color: var(--amarelo);">Combo Completo — 3 Guias</div>
             <div class="hc-sub">Tudo junto com desconto especial</div>
           </div>
-          <div class="hc-price"><div class="original">R$151</div><div class="current" style="color: var(--amarelo);">R$47</div></div>
+          <div class="hc-price"><div class="original">R$151</div><div class="current" style="color: var(--amarelo);">R$9,90</div></div>
         </div>
       </div>
     </div>
@@ -401,17 +545,48 @@ footer { background: #050505; border-top: 1px solid rgba(255,215,0,0.1); padding
           </ul>
         </div>
         <div class="combo-preco-box">
-          <div class="combo-economia">Você economiza R$34</div>
-          <div class="combo-preco-original">De R$151 (separados)</div>
-          <div class="combo-preco-atual">R$47</div>
-          <div class="combo-preco-sub">Pagamento único · Acesso imediato</div>
-          <a href="https://pay.hotmart.com/U105480318D" class="btn-combo" target="_blank">Quero o Combo — R$47</a>
+
+          <!-- PROMO RELÂMPAGO BADGE -->
+          <div class="promo-badge">
+            <span class="promo-raio">⚡</span>
+            <span class="promo-texto">PROMOÇÃO RELÂMPAGO</span>
+            <span class="promo-raio">⚡</span>
+          </div>
+
+          <!-- TIMER -->
+          <div class="promo-timer" id="promo-timer-box">
+            <div class="timer-label">Oferta expira em</div>
+            <div class="timer-digits" id="promo-timer-digits">15:00</div>
+          </div>
+
+          <!-- PREÇO -->
+          <div class="promo-preco-wrap">
+            <div class="promo-de">
+              <span class="promo-de-label">de</span>
+              <span class="promo-de-valor">R$151</span>
+            </div>
+            <div class="promo-por">
+              <span class="promo-por-label">por apenas</span>
+              <div class="promo-valor">
+                <span class="promo-rs">R$</span>9,90
+              </div>
+            </div>
+            <div class="promo-economia-pill">Você economiza R$141,10 agora</div>
+          </div>
+
+          <!-- CTA BUTTON -->
+          <a href="https://pay.hotmart.com/U105480318D" class="btn-combo-promo" target="_blank">
+            <span class="btn-combo-top">⚡ Quero por R$9,90 agora</span>
+            <span class="btn-combo-sub">Antes que o tempo acabe — acesso imediato</span>
+          </a>
+
           <div class="pagamento-seguro">
             🔒 Pagamento 100% seguro via Hotmart
           </div>
           <div class="garantia-combo">
-            🛡️ <span>Garantia de <strong>7 dias</strong> — não gostou, devolvemos todo o dinheiro. Sem perguntas.</span>
+            🛡️ <span>Garantia de <strong>7 dias</strong> — não gostou, devolvemos 100%. Sem perguntas.</span>
           </div>
+
         </div>
       </div>
     </div>
@@ -477,7 +652,7 @@ footer { background: #050505; border-top: 1px solid rgba(255,215,0,0.1); padding
         Vale mais a pena o combo ou um guia individual?
         <span class="faq-icone">+</span>
       </button>
-      <div class="faq-resposta">O combo é a escolha certa para quem vai comprar um carro. Os 3 materiais se complementam: o guia te prepara antes, o checklist você usa na visita e o guia de transferência cobre o pós-compra. Separado sai R$81 — no combo são R$47.</div>
+      <div class="faq-resposta">O combo é a escolha certa para quem vai comprar um carro. Os 3 materiais se complementam: o guia te prepara antes, o checklist você usa na visita e o guia de transferência cobre o pós-compra. Separado sai R$81 — no combo são R$9,90.</div>
     </div>
     <div class="faq-item">
       <button class="faq-pergunta" onclick="toggleFaq(this)">
@@ -521,15 +696,21 @@ function toggleFaq(btn) {
   if (!isOpen) item.classList.add('open');
 }
 function updateUrgency() {
-  const end = new Date(); end.setDate(end.getDate() + 3);
+  const end = new Date(); end.setTime(end.getTime() + 15 * 60 * 1000);
   const bar = document.getElementById('urgency-bar');
+  const digits = document.getElementById('promo-timer-digits');
+  const timerBox = document.getElementById('promo-timer-box');
   function tick() {
     const diff = end - new Date();
-    if (diff <= 0) return;
-    const h = Math.floor(diff/3600000);
-    const m = Math.floor((diff%3600000)/60000);
-    const s = Math.floor((diff%60000)/1000);
-    bar.innerHTML = '🔥 Oferta especial de lançamento — Combo 3 guias por R$47 <span>· Encerra em ' + h + 'h ' + m + 'm ' + s + 's</span>';
+    if (diff <= 0) {
+      bar.innerHTML = '⚠️ Oferta encerrada — Recarregue a página para nova disponibilidade';
+      if (digits) digits.textContent = '00:00';
+      return;
+    }
+    const m = String(Math.floor(diff / 60000)).padStart(2,'0');
+    const s = String(Math.floor((diff % 60000) / 1000)).padStart(2,'0');
+    bar.innerHTML = '⚡ PROMOÇÃO RELÂMPAGO — Combo 3 guias por <strong>R$9,90</strong> <span>· Encerra em ' + m + ':' + s + '</span>';
+    if (digits) digits.textContent = m + ':' + s;
   }
   tick(); setInterval(tick, 1000);
 }
