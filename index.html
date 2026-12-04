@@ -3,8 +3,13 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>SWAP BR — Compre seu carro com segurança</title>
-  <meta name="description" content="3 guias completos de educação automotiva. Compra segura, avaliação e transferência. Acesso imediato."/>
+  <title>SWAP BR — Compre seu carro com segurança | Guia + Checklist 60+ pontos</title>
+  <meta name="description" content="3 PDFs para comprar carro usado sem cair em cilada: guia de compra segura, checklist de avaliação com 60+ pontos e guia de transferência em SP. Garantia de 7 dias via Hotmart."/>
+  <link rel="canonical" href="https://www.swapbr.com.br/"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="SWAP BR — Compre seu carro com segurança"/>
+  <meta property="og:description" content="Guia de compra segura, checklist de avaliação com 60+ pontos e guia de transferência em SP. Garantia de 7 dias via Hotmart."/>
+  <meta property="og:url" content="https://www.swapbr.com.br/"/>
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-K7NB7GJ9YS"></script>
@@ -74,70 +79,7 @@
       color: #fff;
     }
 
-    /* ─── CRONÔMETRO ─── */
-    .timer-section {
-      background: var(--carbon);
-      border-bottom: 1px solid var(--borda);
-      padding: 0;
-    }
-    .timer-inner {
-      max-width: 700px;
-      margin: 0 auto;
-      padding: 28px 24px;
-      text-align: center;
-    }
-    .timer-label {
-      font-family: var(--f-titulo);
-      font-size: 13px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      color: var(--muted2);
-      margin-bottom: 14px;
-    }
-    .timer-label span { color: var(--vermelho); }
-    .timer-display {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .timer-block {
-      background: var(--preto);
-      border: 1px solid var(--borda2);
-      border-radius: 6px;
-      padding: 12px 20px;
-      min-width: 72px;
-      text-align: center;
-    }
-    .timer-num {
-      font-family: var(--f-titulo);
-      font-size: 42px;
-      font-weight: 700;
-      color: var(--amarelo);
-      line-height: 1;
-      display: block;
-      letter-spacing: -1px;
-    }
-    .timer-unit {
-      font-size: 10px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--muted);
-      display: block;
-      margin-top: 4px;
-    }
-    .timer-sep {
-      font-family: var(--f-titulo);
-      font-size: 36px;
-      color: var(--borda2);
-      margin-bottom: 6px;
-    }
-    .timer-sub {
-      font-size: 13px;
-      color: var(--muted);
-      margin-top: 14px;
-      font-style: italic;
-    }
-    .timer-sub strong { color: var(--off-white); font-style: normal; }
+    /* Cronômetro removido em 2026-12-04: a oferta não tem prazo real; preço e garantia não dependem de contagem regressiva. */
 
     /* ─── HERO ─── */
     .hero {
@@ -588,7 +530,7 @@
       font-size: 14px; color: var(--muted2); line-height: 1.8; font-weight: 300;
       border-top: 1px solid var(--borda);
     }
-    .faq-item.open .faq-ans { max-height: 200px; }
+    .faq-item.open .faq-ans { max-height: 420px; }
     .faq-item.open .faq-ans-inner { padding: 18px 22px; }
     .faq-item.open .faq-icon { transform: rotate(45deg); }
 
@@ -665,18 +607,6 @@
     }
     .garantia-txt strong { color: #888; }
 
-    /* ─── TIMER EXPIRADO ─── */
-    .timer-expirado {
-      display: none;
-      background: var(--vermelho);
-      color: #fff;
-      text-align: center;
-      padding: 16px 24px;
-      font-family: var(--f-titulo);
-      font-size: 16px;
-      font-weight: 600;
-      letter-spacing: 1px;
-    }
 
     /* ─── FOOTER ─── */
     footer {
@@ -715,14 +645,43 @@
     .hero-content > *:nth-child(5) { animation-delay: 0.45s; }
     .hero-content > *:nth-child(6) { animation-delay: 0.55s; }
 
+    /* ─── CONFIANÇA / QUEM SOMOS / LEGAL ─── */
+    .trust-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin-top: 18px; font-size: 13px; color: var(--muted2); }
+    .trust-row span { display: inline-flex; align-items: center; gap: 6px; }
+    .trust-row strong { color: var(--off-white); font-weight: 600; }
+    .quem-section { background: var(--carbon); border-bottom: 1px solid var(--borda); padding: 72px 24px; }
+    .quem-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 48px; }
+    .quem-card { background: var(--carbon2); border: 1px solid var(--borda); border-radius: 8px; padding: 32px 28px; }
+    .quem-card h3 { font-family: var(--f-titulo); font-size: 20px; font-weight: 700; text-transform: uppercase; margin-bottom: 10px; letter-spacing: .3px; }
+    .quem-card p { font-size: 14px; color: var(--muted2); line-height: 1.8; font-weight: 300; }
+    .quem-card p strong { color: var(--off-white); font-weight: 600; }
+    .para-quem { max-width: 640px; margin: 48px auto 0; background: var(--carbon2); border: 1px solid var(--borda); border-radius: 10px; padding: 28px 32px; text-align: left; }
+    .para-quem h3 { font-family: var(--f-titulo); font-size: 16px; letter-spacing: 2px; text-transform: uppercase; color: var(--amarelo); margin-bottom: 14px; }
+    .para-quem ul { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #bbb; line-height: 1.6; }
+    .para-quem li::before { content: "\2713  "; color: var(--verde); font-weight: 700; }
+    .para-quem li.nao::before { content: "\2715  "; color: var(--vermelho); }
+    .checklist-destaque { max-width: 640px; margin: 40px auto 0; border: 1px solid rgba(240,192,0,.35); background: linear-gradient(135deg, rgba(240,192,0,.08), rgba(240,192,0,.02)); border-radius: 10px; padding: 28px 32px; text-align: left; }
+    .checklist-destaque h3 { font-family: var(--f-titulo); font-size: 18px; text-transform: uppercase; margin-bottom: 8px; }
+    .checklist-destaque p { font-size: 14px; color: var(--muted2); line-height: 1.8; font-weight: 300; }
+    .checklist-destaque p strong { color: var(--off-white); }
+    .btn-duvida { display: inline-block; margin-top: 20px; border: 1px solid var(--borda2); color: var(--off-white); font-family: var(--f-titulo); font-size: 14px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; padding: 14px 28px; border-radius: 4px; text-decoration: none; transition: border-color .18s, background .18s; }
+    .btn-duvida:hover { border-color: var(--amarelo); background: rgba(240,192,0,.06); }
+    .garantia-box { max-width: 640px; margin: 0 auto 36px; background: var(--carbon2); border: 1px solid rgba(39,168,90,.35); border-radius: 10px; padding: 24px 28px; text-align: left; }
+    .garantia-box h3 { font-family: var(--f-titulo); font-size: 18px; text-transform: uppercase; color: var(--verde); margin-bottom: 8px; }
+    .garantia-box p { font-size: 14px; color: var(--muted2); line-height: 1.8; font-weight: 300; }
+    .garantia-box p strong { color: var(--off-white); }
+    .legal-links { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 12px; }
+    .legal-links a { color: var(--muted); text-decoration: none; }
+    .legal-links a:hover { color: var(--off-white); text-decoration: underline; }
+
     /* ─── RESPONSIVE ─── */
     @media (max-width: 760px) {
       .materiais-grid { grid-template-columns: 1fr; }
       .dores-grid { grid-template-columns: 1fr; }
       .depo-grid { grid-template-columns: 1fr; }
+      .quem-grid { grid-template-columns: 1fr; }
       .hero h1 { font-size: 36px; }
       .preco-por { font-size: 56px; }
-      .timer-num { font-size: 34px; }
       footer { flex-direction: column; align-items: flex-start; }
     }
   </style>
@@ -731,30 +690,7 @@
 
 <!-- BARRA TOPO -->
 <div class="top-bar">
-  ⚡ Oferta especial de lançamento — disponível por tempo limitado
-</div>
-
-<!-- CRONÔMETRO -->
-<div class="timer-section">
-  <div class="timer-inner">
-    <div class="timer-label">Esta oferta expira em <span>↓</span></div>
-    <div class="timer-display">
-      <div class="timer-block">
-        <span class="timer-num" id="t-min">15</span>
-        <span class="timer-unit">min</span>
-      </div>
-      <div class="timer-sep">:</div>
-      <div class="timer-block">
-        <span class="timer-num" id="t-sec">00</span>
-        <span class="timer-unit">seg</span>
-      </div>
-    </div>
-    <div class="timer-sub">Após esse tempo o preço volta para <strong>R$47</strong></div>
-  </div>
-</div>
-
-<div class="timer-expirado" id="timer-expirado">
-  ⚠ O tempo desta oferta expirou. O preço voltou para R$47.
+  ⚡ SWAP BR — Carro sem mistério: compre, avalie e transfira com segurança
 </div>
 
 <!-- HERO -->
@@ -779,6 +715,14 @@
     <div class="hero-garantia">
       🔒 7 dias de garantia total — não gostou, devolvemos tudo
     </div>
+
+    <div class="trust-row">
+      <span>✓ <strong>Garantia de 7 dias</strong> via Hotmart</span>
+      <span>✓ Pagamento seguro via Hotmart</span>
+      <span>✓ Acesso imediato após a confirmação</span>
+    </div>
+
+    <a href="mailto:contato.swap.br@gmail.com?subject=D%C3%BAvida%20antes%20de%20comprar%20%E2%80%94%20SWAP%20BR" class="btn-duvida">Tirar dúvida antes de comprar →</a>
   </div>
 </section>
 
@@ -836,6 +780,11 @@
         <div class="material-preco-orig">Valor individual: <span>R$27</span> → <em>incluso</em></div>
       </div>
 
+    </div>
+
+    <div class="checklist-destaque">
+      <h3>🔍 O destaque: checklist de 60+ pontos</h3>
+      <p>O material que a gente usa para avaliar carro usado, ponto a ponto: motor, câmbio, suspensão, pintura e funilaria, elétrica, ar-condicionado, vidros e teste de rodagem. <strong>É para conferir com o celular na mão na hora da visita, sem depender da palavra do vendedor.</strong></p>
     </div>
   </div>
 </section>
@@ -949,6 +898,36 @@
   </div>
 </section>
 
+<!-- QUEM SOMOS -->
+<section class="quem-section">
+  <div class="container">
+    <span class="sec-label">Quem somos</span>
+    <h2 class="sec-title">A gente aqui na Swap</h2>
+    <p class="sec-sub">A Swap BR somos nós dois: o Danilo, que aparece nos vídeos e nas redes, e o Matheus, que trabalha nos bastidores. A gente cria os materiais a partir da prática — avaliando carro usado, conferindo documento e negociando de verdade.</p>
+
+    <div class="quem-grid">
+      <div class="quem-card">
+        <h3>🎥 Danilo — na frente</h3>
+        <p>É o <strong>Danilo</strong> quem grava os vídeos, explica cada passo e responde as dúvidas. Se você já viu a gente no Instagram, é ele quem está na câmera.</p>
+      </div>
+      <div class="quem-card">
+        <h3>🛠️ Matheus — nos bastidores</h3>
+        <p>O <strong>Matheus</strong> trabalha nos bastidores: pesquisa, organização dos materiais e revisão do conteúdo. É ele quem ajuda a deixar tudo pronto antes de chegar até você.</p>
+      </div>
+    </div>
+
+    <div class="para-quem">
+      <h3>Para quem é</h3>
+      <ul>
+        <li>Vai comprar o primeiro carro ou trocar o atual</li>
+        <li>Quer avaliar um usado sem depender só da palavra do vendedor</li>
+        <li>Não entende de mecânica e quer um passo a passo simples</li>
+        <li class="nao">Não é um curso em vídeo com aulas — os materiais são 3 PDFs práticos para usar na hora da compra</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section class="faq-section">
   <div class="container">
@@ -996,6 +975,46 @@
         </div></div>
       </div>
 
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Posso imprimir os materiais?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-ans"><div class="faq-ans-inner">
+          Sim. Os 3 PDFs podem ser lidos no celular, tablet ou computador e também impressos. O checklist foi feito para imprimir ou levar no celular na hora da visita ao carro.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Quais formas de pagamento são aceitas?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-ans"><div class="faq-ans-inner">
+          As formas de pagamento são as oferecidas no checkout da Hotmart — confira as opções disponíveis na hora de pagar.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Como falo com o suporte antes de comprar?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-ans"><div class="faq-ans-inner">
+          Pelo e-mail contato.swap.br@gmail.com — o suporte por e-mail é para todos, antes e depois da compra. O suporte pelo WhatsApp é exclusivo para compradores e é liberado após a compra.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Por quanto tempo tenho acesso aos materiais?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-ans"><div class="faq-ans-inner">
+          O acesso é vitalício: pagamento único e os 3 PDFs ficam disponíveis na Hotmart para download ou leitura online, sem prazo para expirar.
+        </div></div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -1017,6 +1036,11 @@
     </ul>
   </div>
 
+  <div class="garantia-box">
+    <h3>🔒 Garantia de 7 dias via Hotmart</h3>
+    <p>Compre, leia os 3 PDFs e use o checklist na próxima visita. Se não for para você, <strong>peça o reembolso total em até 7 dias direto pela Hotmart</strong>, sem perguntas e sem burocracia.</p>
+  </div>
+
   <div class="preco-cta">
     <span class="de">R$47</span>
     <span class="por">R$9,90</span>
@@ -1026,77 +1050,23 @@
     Quero tudo isso por R$9,90
   </a>
 
-  <div class="garantia-txt">🔒 <strong>Garantia de 7 dias</strong> · Pagamento seguro via Hotmart</div>
+  <div class="garantia-txt">🔒 <strong>Garantia de 7 dias via Hotmart</strong> · Pagamento seguro · Acesso imediato após a confirmação</div>
 </section>
 
 <!-- FOOTER -->
 <footer>
   <a href="#" class="footer-logo">SWAP<span>BR</span></a>
-  <p>© 2025 SWAP BR — Educação Automotiva</p>
+  <div class="legal-links">
+    <a href="privacidade.html">Política de Privacidade</a>
+    <a href="termos.html">Termos de Uso</a>
+    <a href="reembolso.html">Política de Reembolso</a>
+    <a href="mailto:contato.swap.br@gmail.com">contato.swap.br@gmail.com</a>
+  </div>
+  <p>© 2026 SWAP BR — Educação Automotiva</p>
   <p style="font-size:11px;color:#444;">Todos os direitos reservados</p>
 </footer>
 
 <script>
-  // ─── CRONÔMETRO 15 MINUTOS ───
-  (function() {
-    const STORAGE_KEY = 'swapbr_timer_end';
-    let endTime = localStorage.getItem(STORAGE_KEY);
-
-    if (!endTime) {
-      endTime = Date.now() + 15 * 60 * 1000;
-      localStorage.setItem(STORAGE_KEY, endTime);
-    } else {
-      endTime = parseInt(endTime, 10);
-    }
-
-    const minEl = document.getElementById('t-min');
-    const secEl = document.getElementById('t-sec');
-    const expEl = document.getElementById('timer-expirado');
-    const timerSection = document.querySelector('.timer-section');
-    const topBar = document.querySelector('.top-bar');
-
-    function pad(n) { return String(n).padStart(2, '0'); }
-
-    function tick() {
-      const diff = endTime - Date.now();
-      if (diff <= 0) {
-        minEl.textContent = '00';
-        secEl.textContent = '00';
-        // Expirado: mostra banner e trava botões
-        expEl.style.display = 'block';
-        timerSection.style.display = 'none';
-        topBar.style.background = '#333';
-        topBar.textContent = 'Oferta expirada — acesso por R$47';
-        // Atualiza todos os preços e botões
-        document.querySelectorAll('.btn-comprar-hero, .btn-cta-main').forEach(btn => {
-          btn.textContent = 'Comprar agora — R$47';
-          btn.style.background = '#555';
-          btn.style.color = '#fff';
-          btn.style.boxShadow = 'none';
-          btn.onclick = function() { gtag('event','click_comprar_expirado'); };
-        });
-        document.querySelectorAll('.preco-por').forEach(el => { el.innerHTML = '<sup>R$</sup> 47<span class="centavos">,00</span>'; });
-        document.querySelectorAll('.preco-cta .por').forEach(el => { el.textContent = 'R$47,00'; });
-        clearInterval(interval);
-        return;
-      }
-
-      const mins = Math.floor(diff / 60000);
-      const secs = Math.floor((diff % 60000) / 1000);
-      minEl.textContent = pad(mins);
-      secEl.textContent = pad(secs);
-
-      // Pisca vermelho nos últimos 60s
-      if (diff < 60000) {
-        minEl.style.color = '#d93030';
-        secEl.style.color = '#d93030';
-      }
-    }
-
-    tick();
-    const interval = setInterval(tick, 500);
-  })();
-
   // ─── FAQ ACCORDION ───
   function toggleFaq(btn) {
     const item = btn.closest('.faq-item');
